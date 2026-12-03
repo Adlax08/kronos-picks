@@ -870,6 +870,29 @@ input[type="date"]::-webkit-calendar-picker-indicator { filter: invert(0.75); cu
 .market-row .m-detail { font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--k-dim); }
 .market-row.strong .m-pick { color: var(--k-lime); }
 
+/* Marcador exacto: sub-bloque dentro del desplegable del partido. */
+.scoreboard-block {
+  margin: 6px 12px 10px;
+  padding: 8px 0 2px;
+  border-top: 1px dashed var(--k-line-soft);
+}
+.scoreboard-head {
+  display: flex; align-items: center; gap: 6px;
+  padding: 2px 0 6px;
+}
+.scoreboard-head .material-symbols-outlined { font-size: 15px; color: var(--k-dim); }
+.scoreboard-title {
+  font-family: 'JetBrains Mono', monospace; font-size: 9.5px; font-weight: 600;
+  text-transform: uppercase; letter-spacing: 0.08em; color: var(--k-dim);
+}
+.scoreboard-best {
+  margin-left: auto;
+  font-family: 'JetBrains Mono', monospace; font-size: 10.5px; color: var(--k-dim);
+}
+.scoreboard-best strong { color: var(--k-lime); }
+.scoreboard-rows .market-row { padding-left: 0; padding-right: 0; }
+.scoreboard-rows .market-row:first-child { border-top: 0; }
+
 /* ═══════════════ REGISTRO ═══════════════ */
 .k-registro-head {
   display: flex; align-items: flex-start; justify-content: space-between;
